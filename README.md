@@ -1,6 +1,6 @@
 # Dashboard Armada Bus — Backend
 
-Layanan backend Go untuk memantau posisi GPS armada bus, riwayat perjalanan, dan event geofence depot.
+Latihan backend Go tahap awal dengan pemeriksaan kesehatan layanan. Penyimpanan riwayat di PostgreSQL dan pemberitahuan saat bus memasuki area depot masih dirancang.
 
 ## Prasyarat
 
@@ -9,7 +9,7 @@ Layanan backend Go untuk memantau posisi GPS armada bus, riwayat perjalanan, dan
 ## Menjalankan Server
 
 ```sh
-go run ./
+go run ./cmd/server
 ```
 
 Server berjalan di `:8080`.
